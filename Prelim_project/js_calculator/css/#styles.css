@@ -1,5 +1,5 @@
 body{
-    background-color: #c2a07a;
+    background-color: #aa6516;
     font-family:Arial, Helvetica, sans-serif;
     display:flex;
     justify-content: center;
@@ -7,23 +7,23 @@ body{
     height:100vh;
 }
 .holder{
-    background-color: #69421cee;
+    background-color: #684828ee;
     padding: 30px;
     border-radius:10px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    box-shadow: 0 4px 8px rgba(126, 87, 87, 0.5);
     text-align:center;
 }
 label{
     display:block;
     margin-bottom: 5px;
-    color: #1a0a0a;
+    color: #754d4d;
 }
 .inputbox{
     margin-bottom: 15px;
 }
 input[type=text]{
     width:calc(100%-22px);
-    border: 1px solid #ccc;
+    border: 1px solid #4b2e2e;
     border-radius:5px;
     padding:10px;
 }
@@ -31,7 +31,7 @@ button{
     padding:10px 20px;
     border:none;
     border-radius:5px;
-    background-color: bisque;
+    background-color: rgb(156, 101, 32);
     color:#1a0a0a;
     font-size:16px;
 }
@@ -41,7 +41,7 @@ button{
     margin-top:20px;
 }
 button:hover{
-    background-color: peru;
-    color:rgb(68, 44, 7);
+    background-color: rgb(133, 108, 82);
+    color:rgb(134, 114, 84);
 }
 

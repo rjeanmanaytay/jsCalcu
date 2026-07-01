@@ -6,25 +6,37 @@
     <title>Document</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
-    <div class="holder">
-        <h1>Sum Calculator</h1>
+    
+        <div class="holder">
+        <h1>Calculator</h1>
+
         <div class="inputbox">
-            <label>Enter first number</label>
+            <label> Enter first number: </label>
             <input type="text" id="num1"/>
         </div>
 
         <div class="inputbox">
-            <label>Enter second number</label>
+            <label> Enter second number: </label>
             <input type="text" id="num2"/>
         </div>
 
-        <div class="btn">
-            <button onClick="calculateSum()">Calculate Sum</button>
-            <button>Clear</button>
+        <div class="inputbox">
+            <label> Enter third number: </label>
+            <input type="text" id="num3"/>
         </div>
+
+        <div class="btn">
+            <button onclick="calculateSum()">+</button>
+            <button onclick="calculateProduct()">x</button>
+            <button onclick="clearInputs()">Clear</button>
+        </div>
+
         <p id="result">This is for the answer</p>
+
     </div>
     <script src="js/script.js"></script>
+
 </body>
 </html>
